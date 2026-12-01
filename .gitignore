@@ -1,0 +1,44 @@
+# Build output
+/mutami
+/mutami.exe
+/dist/
+/bin/
+
+# Go binaries and artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Coverage & profiling
+coverage.*
+*.coverprofile
+profile.cov
+*.prof
+
+# Go workspace
+go.work
+go.work.sum
+
+vendor/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+/assets/
