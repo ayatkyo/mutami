@@ -115,7 +115,14 @@ afterTerminate:
 
 ## Quick start
 
-Build for your server (no cgo required):
+Download a prebuilt binary from the [latest release](https://github.com/ayatkyo/mutami/releases/latest) (Linux amd64 and arm64):
+
+```sh
+# Use arm64 instead of amd64 on ARM servers.
+curl -L https://github.com/ayatkyo/mutami/releases/latest/download/mutami_linux_amd64.tar.gz | tar -xz mutami
+```
+
+Or build it yourself (no cgo required):
 
 ```sh
 GOOS=linux GOARCH=amd64 CGO_ENABLED=0 go build -o mutami .
